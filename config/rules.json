@@ -1,0 +1,5 @@
+[
+  { "id": "R1", "field": "amount",  "op": ">",  "value": 500,      "action": "ESCALATE",   "priority": 10 },
+  { "id": "R2", "field": "country", "op": "==", "value": "IN",     "action": "FAST_TRACK", "priority": 5 },
+  { "id": "R3", "field": "tier",    "op": "in", "value": ["gold"], "action": "PRIORITY",   "priority": 7 }
+]

@@ -1,0 +1,20 @@
+{
+  "name": "policy-automation",
+  "version": "1.0.0",
+  "description": "Config-driven policy automation in Node.js: rules engine, scheduler, idempotent reminder job",
+  "main": "src/index.js",
+  "scripts": {
+    "demo": "node --disable-warning=ExperimentalWarning src/index.js demo",
+    "demo:pg": "node --env-file=.env src/pgDemo.js",
+    "start": "node --disable-warning=ExperimentalWarning src/index.js start",
+    "test": "node --disable-warning=ExperimentalWarning --test"
+  },
+  "dependencies": {
+    "pg": "^8.13.0"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "license": "MIT"
+}
+
